@@ -81,8 +81,8 @@ You can also create your own local account on the **Sign Up** tab. Each signed-i
 
 This is a static site and deploys cleanly to **GitHub Pages**, **Vercel**, **Netlify**, or **Cloudflare Pages** with no build command and the project root (`.`) as the publish directory.
 
-- **GitHub Repository:** _Pending push_
-- **Live Demo:** _Pending deployment_
+- **GitHub Repository:** https://github.com/YASHISRIVASTAVA21/kino_tech-task
+- **Live Demo (GitHub Pages):** https://yashisrivastava21.github.io/kino_tech-task/
 
 ## License
 
